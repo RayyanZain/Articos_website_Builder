@@ -1,0 +1,36 @@
+{
+  "name": "articos-website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "@next/third-parties": "^15.5.4",
+    "@sendgrid/mail": "^8.1.5",
+    "firebase-functions": "^6.4.0",
+    "googleapis": "^159.0.0",
+    "mixpanel-browser": "^2.71.1",
+    "next": "^15.5.2",
+    "posthog-js": "^1.266.0",
+    "posthog-node": "^5.8.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "vwo-smartcode-nextjs": "^1.4.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13"
+  }
+}

@@ -1,0 +1,592 @@
+@import "tailwindcss";
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* SF Pro Rounded fallback */
+@font-face {
+  font-family: 'SF Pro Rounded';
+  src: local('SF Pro Rounded'), local('SF-Pro-Rounded'), local('-apple-system'), local('BlinkMacSystemFont');
+  font-weight: 700;
+}
+
+/* Reset and base styles for better cross-browser consistency */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background-color: #161616 !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #161616 !important;
+  min-height: 100vh;
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+}
+
+/* Prevent horizontal scroll */
+html, body {
+  overflow-x: hidden;
+  background-color: #161616 !important;
+}
+
+/* Ensure images are responsive */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================
+   CUSTOM COMPONENT STYLES
+   ============================================ */
+
+.container-responsive {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-responsive {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-responsive {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* ============================================
+   UNIFIED TYPOGRAPHY SYSTEM
+   ============================================ */
+
+/* Hero Headings (H1) - Used in hero sections */
+.heading-hero {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 640px) {
+  .heading-hero {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .heading-hero {
+    font-size: 3.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-hero {
+    font-size: 3.75rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .heading-hero {
+    font-size: 4rem;
+  }
+}
+
+/* Section Headings (H2) - Used for section titles */
+.heading-section {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 2.5rem;
+  letter-spacing: -0.02rem;
+}
+
+@media (min-width: 640px) {
+  .heading-section {
+    font-size: 2.75rem;
+    line-height: 3.25rem;
+    letter-spacing: -0.0275rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .heading-section {
+    font-size: 3.5rem;
+    line-height: 4rem;
+    letter-spacing: -0.035rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-section {
+    font-size: 4rem;
+    line-height: 4.5rem;
+    letter-spacing: -0.04rem;
+  }
+}
+
+/* Subsection Headings (H3) - Used for use cases, features */
+.heading-subsection {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 1.75rem;
+  line-height: 2rem;
+  letter-spacing: -0.0175rem;
+}
+
+@media (min-width: 640px) {
+  .heading-subsection {
+    font-size: 2rem;
+    line-height: 2.25rem;
+    letter-spacing: -0.02rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .heading-subsection {
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+    letter-spacing: -0.025rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-subsection {
+    font-size: 3rem;
+    line-height: 3.5rem;
+    letter-spacing: -0.03rem;
+  }
+}
+
+/* Card Headings (H4) - Used for cards, steps */
+.heading-card {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .heading-card {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .heading-card {
+    font-size: 1.375rem;
+    line-height: 1.875rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-card {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+/* Hero Subheading - Used below hero titles */
+.text-hero-sub {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .text-hero-sub {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-hero-sub {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-hero-sub {
+    font-size: 1.375rem;
+  }
+}
+
+/* Section Subheading - Used below section titles */
+.text-section-sub {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .text-section-sub {
+    font-size: 1.125rem;
+    line-height: 2rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-section-sub {
+    font-size: 1.25rem;
+    line-height: 2.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-section-sub {
+    font-size: 1.375rem;
+    line-height: 2.5rem;
+  }
+}
+
+/* Body Text Large - Primary body text */
+.text-body-lg {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .text-body-lg {
+    font-size: 1.0625rem;
+    line-height: 1.875rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-body-lg {
+    font-size: 1.125rem;
+    line-height: 2rem;
+  }
+}
+
+/* Body Text Medium - Secondary body text */
+.text-body-md {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.4rem;
+}
+
+@media (min-width: 640px) {
+  .text-body-md {
+    font-size: 1rem;
+    line-height: 1.6rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-body-md {
+    font-size: 1.0625rem;
+    line-height: 1.75rem;
+  }
+}
+
+/* Body Text Small - Tertiary body text */
+.text-body-sm {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1.2rem;
+}
+
+@media (min-width: 640px) {
+  .text-body-sm {
+    font-size: 0.875rem;
+    line-height: 1.4rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-body-sm {
+    font-size: 0.9375rem;
+    line-height: 1.5rem;
+  }
+}
+
+/* Caption Text - Labels, badges, small UI text */
+.text-caption {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+  .text-caption {
+    font-size: 0.875rem;
+  }
+}
+
+/* Stats Numbers - Large numbers in stats sections */
+.text-stat {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 2.5rem;
+  line-height: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .text-stat {
+    font-size: 3rem;
+    line-height: 2rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-stat {
+    font-size: 3.5rem;
+    line-height: 2.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-stat {
+    font-size: 3.75rem;
+    line-height: 2.5rem;
+  }
+}
+
+/* Stats Labels - Text below stats numbers */
+.text-stat-label {
+  font-family: var(--font-manrope), 'Manrope', sans-serif;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.875rem;
+  line-height: 1.4rem;
+}
+
+@media (min-width: 640px) {
+  .text-stat-label {
+    font-size: 1rem;
+    line-height: 1.6rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-stat-label {
+    font-size: 1.125rem;
+    line-height: 1.875rem;
+  }
+}
+
+/* Secondary Text Color */
+.text-secondary {
+  color: #9CA3AF;
+}
+
+/* Muted Text Color */
+.text-muted {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@layer utilities {
+  /* Custom utilities */
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Safe area padding for mobile devices */
+  .safe-padding {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  /* Animation delays */
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+
+  /* Custom animations */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 20s linear infinite;
+  }
+
+  /* Hide scrollbar for tab navigation */
+  .scrollbar-hide {
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;  /* Safari and Chrome */
+  }
+
+  /* Slow spin animation for button background */
+  @keyframes spin-slow {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 20s linear infinite;
+  }
+
+  /* Fade in and out animation for button background */
+  @keyframes fadeInOut {
+    0%, 100% {
+      opacity: 0.2;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+
+  /* Pulse animations with different speeds */
+  @keyframes pulse-slow {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+
+  @keyframes pulse-medium {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.7;
+      transform: scale(0.95);
+    }
+  }
+
+  .animate-pulse-slow {
+    animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-pulse-medium {
+    animation: pulse-medium 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  /* Ping animations with different speeds */
+  @keyframes ping-slow {
+    75%, 100% {
+      transform: scale(2);
+      opacity: 0;
+    }
+  }
+
+  @keyframes ping-medium {
+    75%, 100% {
+      transform: scale(1.5);
+      opacity: 0;
+    }
+  }
+
+  .animate-ping-slow {
+    animation: ping-slow 3s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  .animate-ping-medium {
+    animation: ping-medium 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  /* Flow animations for connection lines */
+  @keyframes flow-right {
+    0% {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes flow-left {
+    0% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+  }
+
+  .animate-flow-right {
+    animation: flow-right 3s ease-in-out infinite;
+  }
+
+  .animate-flow-right-delayed {
+    animation: flow-right 3s ease-in-out infinite;
+    animation-delay: 0.5s;
+  }
+
+  .animate-flow-left {
+    animation: flow-left 3s ease-in-out infinite;
+  }
+
+  .animate-flow-left-delayed {
+    animation: flow-left 3s ease-in-out infinite;
+    animation-delay: 0.5s;
+  }
+
+  /* Move right animation for particles */
+  @keyframes moveRight {
+    0% {
+      transform: translateX(0);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(100px);
+      opacity: 0;
+    }
+  }
+
+  .animate-moveRight {
+    animation: moveRight 4s ease-in-out infinite;
+  }
+}
