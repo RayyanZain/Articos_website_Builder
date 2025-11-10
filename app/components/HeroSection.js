@@ -383,7 +383,7 @@ export default function HeroSection() {
 
         {/* Main heading */}
         <h1 className="text-[1.5rem] xs:text-[1.875rem] sm:text-[2.25rem] md:text-[3rem] lg:text-[4rem] xl:text-[4.5rem] 2xl:text-[5rem] font-medium leading-[1.8rem] xs:leading-[2.25rem] sm:leading-[2.75rem] md:leading-[3.5rem] lg:leading-[4.5rem] xl:leading-[5rem] 2xl:leading-[5.5rem] tracking-[-0.02em] mb-3 sm:mb-4 md:mb-5 font-manrope text-center px-4">
-          <span className="text-[#9CA3AF]">Build with</span>{' '}
+          <span className="text-[#9CA3AF]">testwith</span>{' '}
           <span className="text-white font-extrabold">evidence,</span>
           <br />
           <span className="text-[#9CA3AF]">not</span>{' '}
@@ -627,4 +627,4 @@ export default function HeroSection() {
       )}
     </>
   );
-} 
+}
