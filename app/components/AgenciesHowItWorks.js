@@ -14,7 +14,7 @@ export default function AgenciesHowItWorks() {
 
       const stepElements = stepsRef.current;
       const windowHeight = window.innerHeight;
-      const triggerPoint = windowHeight * 0.4;
+      const triggerPoint = windowHeight * 0.6;
 
       let currentStep = 0;
       let currentHeight = 141;
@@ -22,9 +22,9 @@ export default function AgenciesHowItWorks() {
       stepElements.forEach((element, index) => {
         if (element) {
           const rect = element.getBoundingClientRect();
-          const dotPosition = rect.top + 134;
+          const elementTop = rect.top;
 
-          if (dotPosition < triggerPoint) {
+          if (elementTop < triggerPoint) {
             currentStep = index;
             const relativePosition = element.offsetTop + 134;
             currentHeight = relativePosition;
@@ -46,19 +46,19 @@ export default function AgenciesHowItWorks() {
       number: "1",
       title: "Tell us what you need",
       description: "Brief us on your target audience, research goals, and what you want to learn. Takes 2 minutes.",
-      icon: <img src="/Step1.gif" alt="Tell us what you need" className="w-full h-full object-contain" />
+      icon: <img src="/Step1.gif" alt="Tell us what you need" className="w-full h-full object-contain max-w-full max-h-full" />
     },
     {
       number: "2",
       title: "We run the research",
       description: "Our virtual users conduct interviews, validate problems, or review your designs instantly - no scheduling, no delays.",
-      icon: <img src="/Step4.gif" alt="We run the research" className="w-full h-full object-contain" />
+      icon: <img src="/step2.gif" alt="We run the research" className="w-full h-full object-contain max-w-full max-h-full" />
     },
     {
       number: "3",
       title: "You get proof",
       description: "Receive structured insights, killer quotes, and prioritized findings ready to strengthen your pitch.",
-      icon: <img src="/Step5.gif" alt="You get proof" className="w-full h-full object-contain" />
+      icon: <img src="/Step5.gif" alt="You get proof" className="w-full h-full object-contain max-w-full max-h-full" />
     }
   ];
 
@@ -137,7 +137,7 @@ export default function AgenciesHowItWorks() {
                   <div className={`relative flex items-center justify-center lg:justify-end transition-all duration-300 ${
                     index <= activeStep ? 'opacity-100' : 'opacity-60'
                   }`}>
-                    <div className="w-full max-w-[400px] sm:max-w-[450px] md:max-w-[500px] lg:max-w-[557px] h-[250px] sm:h-[300px] md:h-[350px] lg:h-[426px] bg-[#1f262b] rounded-2xl sm:rounded-3xl flex items-center justify-center p-6 sm:p-8 md:p-10 border border-white/5">
+                    <div className="w-full max-w-[400px] sm:max-w-[450px] md:max-w-[500px] lg:max-w-[557px] h-[250px] sm:h-[300px] md:h-[350px] lg:h-[426px] bg-[#1f262b] rounded-2xl sm:rounded-3xl flex items-center justify-center p-6 sm:p-8 md:p-10 border border-white/5 overflow-hidden">
                       {step.icon}
                     </div>
                   </div>

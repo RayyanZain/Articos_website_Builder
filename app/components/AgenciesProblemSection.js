@@ -114,35 +114,6 @@ export default function AgenciesProblemSection() {
 
               {/* CTA Button */}
               <div className="relative z-20 my-4 sm:my-6 lg:my-8 w-full lg:w-auto flex justify-center lg:justify-start">
-                {/* Animated glow effect behind button - Layer 1 */}
-                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" style={{ zIndex: -1 }}>
-                  <img
-                    src="/btn-bg-gif.gif"
-                    alt=""
-                    className="w-[120px] sm:w-[140px] lg:w-[160px] h-[120px] sm:h-[140px] lg:h-[160px]"
-                    style={{
-                      filter: 'blur(25px)',
-                      transform: 'rotate(52deg)',
-                      opacity: 0.6,
-                      animation: 'fadeInOut 6s ease-in-out infinite'
-                    }}
-                  />
-                </div>
-                {/* Animated glow effect behind button - Layer 2 */}
-                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" style={{ zIndex: -1 }}>
-                  <img
-                    src="/btn-bg-gif.gif"
-                    alt=""
-                    className="w-[120px] sm:w-[140px] lg:w-[160px] h-[120px] sm:h-[140px] lg:h-[160px]"
-                    style={{
-                      filter: 'blur(25px)',
-                      transform: 'rotate(-30deg)',
-                      opacity: 0.6,
-                      animation: 'fadeInOut 6s ease-in-out infinite',
-                      animationDelay: '3s'
-                    }}
-                  />
-                </div>
                 {/* Signup Button */}
                 <button
                   onClick={handleSignupClick}
@@ -154,9 +125,6 @@ export default function AgenciesProblemSection() {
 
             {/* Right card - Agency Pitch Reality */}
             <div className="w-full lg:w-[580px] relative">
-              {/* Glow effect */}
-              <div className="absolute -inset-1 bg-gradient-to-r from-[#FEA502]/20 to-[#F7D003]/20 rounded-2xl blur-xl opacity-50"></div>
-
               <div className="relative bg-gradient-to-br from-[#1f262b] to-[#161616] rounded-xl sm:rounded-2xl p-6 sm:p-8 border border-[#FEA502]/30 shadow-2xl">
                 {/* Header */}
                 <div className="text-center mb-6">
