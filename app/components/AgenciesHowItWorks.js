@@ -52,7 +52,7 @@ export default function AgenciesHowItWorks() {
       number: "2",
       title: "We run the research",
       description: "Our virtual users conduct interviews, validate problems, or review your designs instantly - no scheduling, no delays.",
-      icon: <img src="/step2.gif" alt="We run the research" className="w-full h-full object-contain max-w-full max-h-full" />
+      icon: <img src="/Step2.gif" alt="We run the research" className="w-full h-full object-contain max-w-full max-h-full" />
     },
     {
       number: "3",
